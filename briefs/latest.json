@@ -1,36 +1,26 @@
 {
-  "date": "2026-12-01",
+  "date": "2026-12-02",
   "status": "news",
   "articles": [
     {
       "importance": "重大",
-      "category": "监管与国家队·ETF数据",
-      "title": "深交所据报停止提供部分 ETF 实时申赎数据",
-      "summary": "彭博援引知情人士称，深交所自11月30日起停止提供四项 ETF 实时申赎指标；路透援引同花顺及券商消息称，当日已无法获得实时数据，同花顺消息人士称将改为下一交易日披露。深交所和同花顺未立即回应置评，停发原因尚不明确。彭博原文受限，依据 The Edge 授权转载；路透独立跟进。",
-      "significance": "相关数据是市场估算国家队盘中操作的线索，调整降低实时透明度；ETF申赎数据本身不能证明买卖者身份，也不能据此判断国家队已停止交易。",
-      "source": "彭博社（The Edge 授权转载）；路透社",
-      "published_at": "2026-11-30 16:47（北京时间，彭博转载）；21:30（路透转载）",
-      "url": "https://www.bloomberg.com/news/articles/2026-11-30/china-halts-real-time-etf-flow-data-that-tracked-state-buying"
+      "category": "监管与交易限制",
+      "title": "彭博：官员据报警告量化基金、保险等机构避免大幅卖股",
+      "summary": "彭博援引知情人士称，最近几周中国官员警告量化基金、保险公司及其他资产管理机构避免大规模卖出股票，以支持市场。彭博原文无法读取，概要仅依据彭博主页及可见报道摘要。",
+      "significance": "涉及机构交易行为和市场流动性；消息来自知情人士，不能视为公开发布的正式禁令，也不能推断全部机构均受同样约束。",
+      "source": "彭博社（原文及可见摘要）",
+      "published_at": "2026-12-01 17:30（北京时间，报道索引时间）",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-01/china-warned-funds-against-heavy-selling-after-stock-market-rout"
     },
     {
       "importance": "重要",
-      "category": "外资·观点",
-      "title": "摩根士丹利称中国股市可能触底，提示美股走弱风险",
-      "summary": "彭博报道，摩根士丹利认为政策支持加强后中国股市可能已触底；其预计国家队买盘可能支撑境内股市至2027年1月，更持久反弹或从二季度开始。该行偏好逢低关注半导体、AI算力及先进制造，同时警告美股持续走弱是重要风险。原文受限，依据 Bloomberg Línea 授权内容。",
-      "significance": "这是外资机构的市场和行业配置观点，不代表已经增持；底部和反弹均为预测，取决于盈利和外部环境。",
-      "source": "彭博社（Bloomberg Línea 授权转载）",
-      "published_at": "2026-11-30 15:51（北京时间，原文索引时间）",
-      "url": "https://www.bloomberg.com/news/articles/2026-11-30/morgan-stanley-calls-bottom-for-china-stocks-on-beijing-support"
-    },
-    {
-      "importance": "重要",
-      "category": "其他市场要闻·银行与利率",
-      "title": "路透：部分大行拟下调同业活期存款利率",
-      "summary": "路透援引知情人士称，部分大型银行自12月1日起将同业活期存款基准利率由1.4%降至1.25%，与隔夜逆回购利率对齐；央行未立即回应置评。国泰海通研究称截至6月底六大国有银行同业活期存款约12.6万亿元。",
-      "significance": "同业利率调整可能缓解银行成本压力、影响货币政策传导；这是机构间存款利率，不是居民活期存款利率调整，也不是央行宣布下调政策利率。",
+      "category": "其他市场要闻·科技公司",
+      "title": "路透：Megaspeed 内部记录涉及 133 亿美元交易，包含阿里子公司",
+      "summary": "路透查阅的 2024 至 2025 年 110 项内部合同审批记录涉及约 133 亿美元合同、交易及协议，包括与阿里巴巴新加坡子公司的海外算力安排。记录未显示硬件运抵中国，也未披露算力终端用户。阿里曾表示其子公司未违反美国限制转移芯片。",
+      "significance": "披露受限制 AI 算力海外供应链规模及上市公司关联，可能影响市场对相关企业海外算力业务和监管风险的判断；记录不等于交易均已完成或违法。",
       "source": "路透社",
-      "published_at": "2026-11-30 13:45（北京时间）",
-      "url": "https://www.reuters.com/world/chinese-banks-cut-rate-interbank-demand-deposits-sources-say-2026-11-30/"
+      "published_at": "2026-12-01 16:11（北京时间）",
+      "url": "https://www.reuters.com/world/china/megaspeed-records-reveal-13-billion-nvidia-deals-with-alibaba-unit-inspur-linked-2026-12-01/"
     }
   ]
 }
