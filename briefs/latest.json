@@ -1,26 +1,26 @@
 {
-  "date": "2026-12-03",
+  "date": "2026-12-04",
   "status": "news",
   "articles": [
     {
       "importance": "重要",
       "category": "外资·实际行动与观点",
-      "title": "路透：海外资金关注中国对冲基金，量化及中性策略受青睐",
-      "summary": "路透称，基金经理反映海外投资者寻求分散风险，关注中国量化及市场中性策略。中国证券投资基金业协会数据显示，中国对冲基金资产9月达9.1万亿元，较2025年末增近30%，但没有外资流入细分数据。灵均投资海外部门一位高管10月称，其已吸引至少3亿美元美国及东南亚资金；Privium计划明年初推出中国基金中的基金，配置最多20家管理人。",
-      "significance": "显示部分海外资金的实际配置和机构兴趣；整体规模增长不能等同于外资净流入，Privium基金仍属计划。",
+      "title": "东方汇理缩小中国股票低配，但仍对股东回报谨慎",
+      "summary": "东方汇理集团首席投资官 Vincent Mortier 告诉路透，该机构上月缩小中国股票低配，理由包括创新实力、房地产市场趋稳迹象以及政府提振消费的能力。他仍关注企业价值能否转化为股东回报，并估计中国股票存在30%至50%的折价。",
+      "significance": "这是外资机构披露的配置调整及其个人判断；缩小低配不等于转为超配，折价幅度是估计。",
       "source": "路透社",
-      "published_at": "2026-12-02 16:58（北京时间）",
-      "url": "https://www.reuters.com/markets/wealth/volatile-times-drive-investors-into-chinese-hedge-funds-2026-12-02/"
+      "published_at": "2026-12-04 01:25（北京时间，路透转载页面时间）",
+      "url": "https://www.reuters.com/business/finance/amundi-is-bullish-chinas-economy-wary-its-stocks-2026-12-03/"
     },
     {
       "importance": "重要",
-      "category": "其他市场要闻·科技与芯片",
-      "title": "路透：腾讯、阿里和字节跳动据报拟将部分英伟达预算转向国产芯片",
-      "summary": "路透援引四位知情人士称，美国收紧海外算力限制后，三家公司正重新分配2027年芯片及算力预算。两位消息人士称腾讯正考虑将多达一半相关预算转向国内供应商；另一位称腾讯原计划明年投入至少300亿元购买英伟达芯片。三家公司尚未确定调整金额。",
-      "significance": "可能改变国产芯片及云计算公司的需求预期；调整仍取决于美方执法和国内产能，不能视为全部采购已经落实。",
+      "category": "外资·跨境融资及并购",
+      "title": "路透：中美生物科技限制提案影响跨境投资和交易结构",
+      "summary": "投资机构及投行告诉路透，中美拟议限制使部分中国生物科技交易暂停或重谈。美国提案仍在征求意见，可能限制涉及中国生物科技的美国股权投资和合资企业，同时允许许可交易；中方此前也提出部分生物医药技术出口管制。Arcstone称，自2025年以来56笔至少5000万美元的相关药物许可交易中至少9笔所用结构可能受到审查。",
+      "significance": "政策尚未最终确定，但不确定性已影响跨境股权融资及研发交易安排；部分交易正在讨论转向授权结构。",
       "source": "路透社",
-      "published_at": "2026-12-02 12:19（北京时间）",
-      "url": "https://www.reuters.com/business/retail-consumer/tencent-alibaba-bytedance-shift-nvidia-budgets-domestic-chips-after-us-curbs-2026-12-02/"
+      "published_at": "2026-12-03 16:12（北京时间）",
+      "url": "https://www.reuters.com/legal/litigation/proposed-us-curbs-force-rethink-china-biotech-deals-2026-12-03/"
     }
   ]
 }
