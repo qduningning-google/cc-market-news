@@ -1,26 +1,5 @@
 {
-  "date": "2026-12-05",
-  "status": "news",
-  "articles": [
-    {
-      "importance": "重要",
-      "category": "监管与国家队·流动性",
-      "title": "彭博：央行增加年末流动性支持",
-      "summary": "彭博报道，中国央行正加大年末流动性支持力度。彭博认为，此举释放出保持借贷成本低位的意图；背景包括经济增速放缓、信用风险上升和股市走弱。原文全文无法读取，概要仅依据可见报道摘要。",
-      "significance": "流动性环境关系到资金成本及债券和股票市场；可见内容未说明具体投放规模，不应据此认定已降息。",
-      "source": "彭博社（原文受限，依据可见摘要）",
-      "published_at": "2026-12-04 11:23（北京时间，报道索引时间）",
-      "url": "https://www.bloomberg.com/news/articles/2026-12-04/pboc-boosts-year-end-liquidity-support-to-spur-growth-ease-risk"
-    },
-    {
-      "importance": "重要",
-      "category": "其他市场要闻·IPO与科技融资",
-      "title": "路透：两家上海 AI 公司据报暂停赴港上市计划",
-      "summary": "路透援引两名知情人士称，上海市委书记陈吉宁被调查后，阶跃星辰和无问芯穹暂停香港上市计划；另有消息人士称，监管正审视相关科技投资。路透未发现所提企业存在不当行为；两家公司及证监会未回应置评。",
-      "significance": "反映上海部分科技企业融资和香港 IPO 计划面临不确定性；暂停为消息人士说法，不代表全面停止科技公司上市审批。",
-      "source": "路透社",
-      "published_at": "2026-12-04 18:00（北京时间，路透转载索引时间）",
-      "url": "https://www.reuters.com/world/china/chinese-ai-firms-halt-ipo-plans-after-shanghai-party-chiefs-downfall-sources-say-2026-12-04/"
-    }
-  ]
+  "date": "2026-12-06",
+  "status": "no_news",
+  "articles": []
 }
