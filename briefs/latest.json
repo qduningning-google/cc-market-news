@@ -1,5 +1,26 @@
 {
-  "date": "2026-12-06",
-  "status": "no_news",
-  "articles": []
+  "date": "2026-12-07",
+  "status": "news",
+  "articles": [
+    {
+      "importance": "重要",
+      "category": "监管·上市公司治理",
+      "title": "证监会：推动37家上市公司大股东归还超196亿元占用资金",
+      "summary": "彭博报道，证监会称今年推动37家上市公司大股东归还超过196亿元被违规占用的公司资金，并推动解决8家公司约67亿元违规担保问题；已处罚15家上市公司及相关责任人，向公安移送38起涉嫌犯罪案件。",
+      "significance": "该执法进展与上市公司治理、公司资产安全及中小股东保护直接相关；数字是监管部门披露的年度累计结果。",
+      "source": "彭博社（The Edge 转载）",
+      "published_at": "2026-12-06 18:47（北京时间，原文索引时间）",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-06/china-regulator-pushes-return-of-19-6-billion-yuan-in-firm-funds"
+    },
+    {
+      "importance": "重要",
+      "category": "外资·观点及配置",
+      "title": "邓普顿基金经理：年中减持部分AI仓位，转向医疗等行业",
+      "summary": "彭博采访基金经理称，邓普顿中国A股基金经理 Nicholas Chui 在年中AI股上涨时削减部分持仓，转向医疗、自动驾驶、机器人及股息股；他仍看好部分回调后的AI硬件，并认为中国股票2027年可能跑赢区域及全球市场。",
+      "significance": "体现海外资管人员已披露的行业轮动与未来观点；看好AI板块或市场表现是预测，不代表已重新增持。",
+      "source": "彭博社（Moneycontrol 转载）",
+      "published_at": "2026-12-06 08:00（北京时间，原文索引时间）",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-06/china-s-top-fund-managers-pivot-beyond-ai-after-painful-reversal"
+    }
+  ]
 }
