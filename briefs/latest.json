@@ -1,16 +1,16 @@
 {
-  "date": "2026-12-09",
+  "date": "2026-12-10",
   "status": "news",
   "articles": [
     {
       "importance": "重要",
-      "category": "外资·实际配置",
-      "title": "彭博：阿布扎比主权基金及加拿大养老金据报配置中国量化管理人",
-      "summary": "彭博援引知情人士称，阿布扎比投资局已投资多家中国量化管理人，加拿大养老金计划投资委员会今年增配中国量化策略，黑石也有相关配置。知情人士称，加拿大养老金两项独立管理账户投资合计涉及数亿美元，采用A股市场中性策略；有关全球投资机构代表拒绝置评。",
-      "significance": "这是大型海外机构配置中国量化策略的资金信号；消息尚未经相关投资机构公开确认，市场中性策略不能简单等同于净买入A股。彭博原文受限，依据可见摘要及Hedgeweek转述。",
-      "source": "彭博社（原文受限；Hedgeweek转述）",
-      "published_at": "2026-12-08 16:14（北京时间）",
-      "url": "https://www.bloomberg.com/news/articles/2026-12-08/china-quants-win-backing-from-abu-dhabi-wealth-fund-cppib"
+      "category": "其他市场要闻·港股与融资",
+      "title": "华润置地拟折价配股募资至多233.4亿港元，股价盘中下挫",
+      "summary": "彭博报道，华润置地拟向现有股东配售约10.7亿股，每股21.82港元，较前一交易日收盘价折让25.38%，计划募集至多233.4亿港元，用于房地产开发和商业物业投资。12月9日早盘股价一度下跌约14%，市值最多减少约36亿美元。配股仍属拟议交易。",
+      "significance": "国有背景房企的大额股权融资及股价反应，反映房地产企业融资需求、股东摊薄和市场风险偏好。彭博原文受限，依据 The Edge 转载；路透此前报道配股方案。",
+      "source": "彭博社（The Edge 转载）；路透社",
+      "published_at": "2026-12-09 13:56（北京时间，彭博转载时间）；2026-12-08 20:26（路透）",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-08/chinese-developer-cr-land-seeks-up-to-3-billion-in-rights-issue"
     }
   ]
 }
