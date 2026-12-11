@@ -1,16 +1,36 @@
 {
-  "date": "2026-12-10",
+  "date": "2026-12-11",
   "status": "news",
   "articles": [
     {
+      "importance": "重大",
+      "category": "其他市场要闻·IPO",
+      "title": "路透：DeepSeek 据报考虑以约2500亿美元估值赴沪上市",
+      "summary": "路透援引知情人士称，DeepSeek 内部讨论约2500亿美元IPO估值目标，计划最迟2027年2月6日前提交上海上市申请；2026年10月融资后估值逾900亿美元。消息人士称时间表和估值尚未最终确定，DeepSeek未回应置评。",
+      "significance": "潜在大型AI上市可能影响科创板融资与科技股估值预期；目标估值、申报和上市均未获确认。",
+      "source": "路透社",
+      "published_at": "2026-12-10 17:12（北京时间）",
+      "url": "https://www.reuters.com/world/china/deepseek-weighs-250-billion-ipo-valuation-filing-by-early-february-people-say-2026-12-10/"
+    },
+    {
       "importance": "重要",
-      "category": "其他市场要闻·港股与融资",
-      "title": "华润置地拟折价配股募资至多233.4亿港元，股价盘中下挫",
-      "summary": "彭博报道，华润置地拟向现有股东配售约10.7亿股，每股21.82港元，较前一交易日收盘价折让25.38%，计划募集至多233.4亿港元，用于房地产开发和商业物业投资。12月9日早盘股价一度下跌约14%，市值最多减少约36亿美元。配股仍属拟议交易。",
-      "significance": "国有背景房企的大额股权融资及股价反应，反映房地产企业融资需求、股东摊薄和市场风险偏好。彭博原文受限，依据 The Edge 转载；路透此前报道配股方案。",
-      "source": "彭博社（The Edge 转载）；路透社",
-      "published_at": "2026-12-09 13:56（北京时间，彭博转载时间）；2026-12-08 20:26（路透）",
-      "url": "https://www.bloomberg.com/news/articles/2026-12-08/chinese-developer-cr-land-seeks-up-to-3-billion-in-rights-issue"
+      "category": "外资·观点",
+      "title": "高盛策略师在彭博节目中看好中国股票，预计至2027年底有约30%上涨空间",
+      "summary": "彭博电视采访高盛中国股票策略师 Si Fu；节目称高盛预计MSCI中国指数到2027年底有约30%上涨空间，并提及中国科技自主与国内半导体投资机会。",
+      "significance": "这是机构对市场和行业的预测，不代表已经增持；涨幅与目标均可能随盈利及估值变化。",
+      "source": "彭博电视",
+      "published_at": "2026-12-10 16:15（北京时间，节目索引时间）",
+      "url": "https://www.youtube.com/watch?v=6LPECg0G5qc"
+    },
+    {
+      "importance": "重要",
+      "category": "其他市场要闻·公司投资",
+      "title": "腾讯承诺向育碧及其子公司投资4.48亿欧元",
+      "summary": "路透报道，腾讯与育碧签署协议，拟通过股份及可转换债券投资合计4.48亿欧元，帮助育碧处理债务到期及流动性；完成后腾讯在Vantage Studios的持股将接近30%，若债券全部转换则接近33%。育碧股价当日盘中上涨约17%。",
+      "significance": "涉及港股大型科技公司的海外游戏资产配置及被投公司再融资；持股变化以交易完成及债券转换为条件。",
+      "source": "路透社",
+      "published_at": "2026-12-10 16:39（北京时间）",
+      "url": "https://www.reuters.com/world/china/ubisoft-jumps-tencent-commits-refinance-videogame-makers-debt-2026-12-10/"
     }
   ]
 }
