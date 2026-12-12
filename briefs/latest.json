@@ -1,36 +1,36 @@
 {
-  "date": "2026-12-11",
+  "date": "2026-12-12",
   "status": "news",
   "articles": [
     {
       "importance": "重大",
-      "category": "其他市场要闻·IPO",
-      "title": "路透：DeepSeek 据报考虑以约2500亿美元估值赴沪上市",
-      "summary": "路透援引知情人士称，DeepSeek 内部讨论约2500亿美元IPO估值目标，计划最迟2027年2月6日前提交上海上市申请；2026年10月融资后估值逾900亿美元。消息人士称时间表和估值尚未最终确定，DeepSeek未回应置评。",
-      "significance": "潜在大型AI上市可能影响科创板融资与科技股估值预期；目标估值、申报和上市均未获确认。",
+      "category": "监管·房地产债券",
+      "title": "沪深北交易所发布房企债券融资指引，明确募集资金用途和偿债安排",
+      "summary": "交易所公布指引：住宅开发企业发债资金可用于项目建设或收购、偿还相关有息债务及补充相关流动资金；补流不超过募集资金的20%。期限超过3年的新债须分期偿还，到期剩余本金不超过50%。",
+      "significance": "正式指引明确房企债券融资与偿债约束，影响开发商再融资和信用风险；不代表具体企业已获得融资。",
       "source": "路透社",
-      "published_at": "2026-12-10 17:12（北京时间）",
-      "url": "https://www.reuters.com/world/china/deepseek-weighs-250-billion-ipo-valuation-filing-by-early-february-people-say-2026-12-10/"
+      "published_at": "2026-12-11 19:38（北京时间）",
+      "url": "https://www.reuters.com/markets/asia/chinas-stock-exchanges-release-bond-financing-guidelines-home-developers-2026-12-11/"
     },
     {
       "importance": "重要",
-      "category": "外资·观点",
-      "title": "高盛策略师在彭博节目中看好中国股票，预计至2027年底有约30%上涨空间",
-      "summary": "彭博电视采访高盛中国股票策略师 Si Fu；节目称高盛预计MSCI中国指数到2027年底有约30%上涨空间，并提及中国科技自主与国内半导体投资机会。",
-      "significance": "这是机构对市场和行业的预测，不代表已经增持；涨幅与目标均可能随盈利及估值变化。",
-      "source": "彭博电视",
-      "published_at": "2026-12-10 16:15（北京时间，节目索引时间）",
-      "url": "https://www.youtube.com/watch?v=6LPECg0G5qc"
+      "category": "外资·基金表现与观点",
+      "title": "桥水中国基金连续三个月亏损，投资者信指出赎回压力",
+      "summary": "路透查阅投资者信：人民币计价的全天候增强3号基金11月税费前跌1.9%，此前9月、10月税费后分别跌3.8%和6.7%，今年迄今跌超3%；桥水在信中称股市下跌加剧产品赎回压力。",
+      "significance": "反映外资管理人在中国多资产配置遭遇压力；基金业绩和对赎回压力的判断不等于已披露具体调仓或外资净流出。",
+      "source": "路透社",
+      "published_at": "2026-12-11 13:47（北京时间）",
+      "url": "https://www.reuters.com/markets/asia/bridgewater-china-suffers-three-month-losing-streak-investor-letters-show-2026-12-11/"
     },
     {
       "importance": "重要",
-      "category": "其他市场要闻·公司投资",
-      "title": "腾讯承诺向育碧及其子公司投资4.48亿欧元",
-      "summary": "路透报道，腾讯与育碧签署协议，拟通过股份及可转换债券投资合计4.48亿欧元，帮助育碧处理债务到期及流动性；完成后腾讯在Vantage Studios的持股将接近30%，若债券全部转换则接近33%。育碧股价当日盘中上涨约17%。",
-      "significance": "涉及港股大型科技公司的海外游戏资产配置及被投公司再融资；持股变化以交易完成及债券转换为条件。",
+      "category": "其他市场要闻·债券信用",
+      "title": "万科债权人否决三年展期方案，批准30个工作日偿付宽限期",
+      "summary": "据公司公告，余额12亿元、12月15日到期的一只境内债，其债权人否决了先偿还5%本金、其余展期三年的提案，另行批准30个工作日宽限期。路透称万科也寻求以相同条件展期12月28日到期债券。",
+      "significance": "表明大型房企债务重组仍有不确定性；宽限期和展期遭否决不等同于已经发生违约。",
       "source": "路透社",
-      "published_at": "2026-12-10 16:39（北京时间）",
-      "url": "https://www.reuters.com/world/china/ubisoft-jumps-tencent-commits-refinance-videogame-makers-debt-2026-12-10/"
+      "published_at": "2026-12-11 16:59（北京时间）",
+      "url": "https://www.reuters.com/world/china-vanke-bondholders-reject-3-year-repayment-delay-approve-new-grace-period-2026-12-11/"
     }
   ]
 }
