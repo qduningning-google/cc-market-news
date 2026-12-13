@@ -1,36 +1,16 @@
 {
-  "date": "2026-12-12",
+  "date": "2026-12-13",
   "status": "news",
   "articles": [
     {
-      "importance": "重大",
-      "category": "监管·房地产债券",
-      "title": "沪深北交易所发布房企债券融资指引，明确募集资金用途和偿债安排",
-      "summary": "交易所公布指引：住宅开发企业发债资金可用于项目建设或收购、偿还相关有息债务及补充相关流动资金；补流不超过募集资金的20%。期限超过3年的新债须分期偿还，到期剩余本金不超过50%。",
-      "significance": "正式指引明确房企债券融资与偿债约束，影响开发商再融资和信用风险；不代表具体企业已获得融资。",
-      "source": "路透社",
-      "published_at": "2026-12-11 19:38（北京时间）",
-      "url": "https://www.reuters.com/markets/asia/chinas-stock-exchanges-release-bond-financing-guidelines-home-developers-2026-12-11/"
-    },
-    {
       "importance": "重要",
-      "category": "外资·基金表现与观点",
-      "title": "桥水中国基金连续三个月亏损，投资者信指出赎回压力",
-      "summary": "路透查阅投资者信：人民币计价的全天候增强3号基金11月税费前跌1.9%，此前9月、10月税费后分别跌3.8%和6.7%，今年迄今跌超3%；桥水在信中称股市下跌加剧产品赎回压力。",
-      "significance": "反映外资管理人在中国多资产配置遭遇压力；基金业绩和对赎回压力的判断不等于已披露具体调仓或外资净流出。",
-      "source": "路透社",
-      "published_at": "2026-12-11 13:47（北京时间）",
-      "url": "https://www.reuters.com/markets/asia/bridgewater-china-suffers-three-month-losing-streak-investor-letters-show-2026-12-11/"
-    },
-    {
-      "importance": "重要",
-      "category": "其他市场要闻·债券信用",
-      "title": "万科债权人否决三年展期方案，批准30个工作日偿付宽限期",
-      "summary": "据公司公告，余额12亿元、12月15日到期的一只境内债，其债权人否决了先偿还5%本金、其余展期三年的提案，另行批准30个工作日宽限期。路透称万科也寻求以相同条件展期12月28日到期债券。",
-      "significance": "表明大型房企债务重组仍有不确定性；宽限期和展期遭否决不等同于已经发生违约。",
-      "source": "路透社",
-      "published_at": "2026-12-11 16:59（北京时间）",
-      "url": "https://www.reuters.com/world/china-vanke-bondholders-reject-3-year-repayment-delay-approve-new-grace-period-2026-12-11/"
+      "category": "监管·房地产及信用",
+      "title": "国资监管部门要求国企参与房地产发展新模式建设",
+      "summary": "彭博报道，国务院国资委在12月11日会议上要求国企参与构建房地产发展新模式，并于12日公布相关表态；声明未说明具体企业、资金或实施步骤。概要依据彭博报道的转载可见内容。",
+      "significance": "房地产风险影响房企和相关债券信用；该表态释放政策方向，尚不能推断已有具体救助、资金注入或债券购买。",
+      "source": "彭博社（The Edge转载）",
+      "published_at": "2026-12-12 11:33（北京时间，彭博原文索引时间）",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-12/china-orders-state-firms-to-back-property-push-reforms"
     }
   ]
 }
