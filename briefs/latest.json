@@ -1,16 +1,26 @@
 {
-  "date": "2026-12-13",
+  "date": "2026-12-14",
   "status": "news",
   "articles": [
     {
       "importance": "重要",
-      "category": "监管·房地产及信用",
-      "title": "国资监管部门要求国企参与房地产发展新模式建设",
-      "summary": "彭博报道，国务院国资委在12月11日会议上要求国企参与构建房地产发展新模式，并于12日公布相关表态；声明未说明具体企业、资金或实施步骤。概要依据彭博报道的转载可见内容。",
-      "significance": "房地产风险影响房企和相关债券信用；该表态释放政策方向，尚不能推断已有具体救助、资金注入或债券购买。",
-      "source": "彭博社（The Edge转载）",
-      "published_at": "2026-12-12 11:33（北京时间，彭博原文索引时间）",
-      "url": "https://www.bloomberg.com/news/articles/2026-12-12/china-orders-state-firms-to-back-property-push-reforms"
+      "category": "监管·财政及债券",
+      "title": "财政部明确财政重点，地方专项债可用于清偿拖欠企业账款",
+      "summary": "彭博报道，财政部提出落实下一年度经济工作重点的财政安排，其中地方政府专项债可用于清偿拖欠企业的账款；可见报道未列明发行规模及具体实施细则。概要仅依据彭博报道可见摘要。",
+      "significance": "专项债用途涉及地方财政、企业现金流及债券供给；这是财政安排方向，不代表已完成发债或清偿。",
+      "source": "彭博社（原文可见摘要）",
+      "published_at": "2026-12-13 15:24（北京时间，报道索引时间）",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-13/china-details-fiscal-priorities-sets-out-to-clear-overdue-bills"
+    },
+    {
+      "importance": "重要",
+      "category": "其他市场要闻·科技融资与AI风险",
+      "title": "彭博：AI投资风险受到中国政策层关注，科技股回撤加大融资挑战",
+      "summary": "彭博分析称，中国有关领导和央行官员近期对AI无序发展及高风险融资发出警示；彭博估算，6月至11月三个科技指数所含企业市值合计缩水1.7万亿美元。彭博智能预计中国主要互联网公司至2030年AI基础设施支出超过3430亿美元。",
+      "significance": "科技股下跌与AI投资回报不确定性影响企业融资和估值；相关支出是机构预测，警示不等于出台了新的交易限制。",
+      "source": "彭博社（Yahoo转载）",
+      "published_at": "2026-12-13 13:00（北京时间）",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-13/ai-bust-threat-gets-xi-s-attention-as-china-faces-off-against-us"
     }
   ]
 }
