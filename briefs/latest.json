@@ -1,36 +1,26 @@
 {
-  "date": "2026-12-15",
+  "date": "2026-12-16",
   "status": "news",
   "articles": [
     {
-      "importance": "重要",
-      "category": "国家队·资金数据",
-      "title": "中投年报：汇金管理国有金融资本7.51万亿元",
-      "summary": "路透报道中投公司2025年报：截至2025年末，中央汇金管理国有金融资本7.51万亿元，较上年末增4.2%，直接持有26家中国金融机构股权；中投总资产1.81万亿美元。",
-      "significance": "提供国家队主要机构的资产与持股背景；数据截至2025年末，不代表近期ETF买入规模或新增可用稳市资金。",
+      "importance": "重大",
+      "category": "其他市场要闻·科技供应链",
+      "title": "路透：英伟达据报暂停向中国交付多款符合美国出口规则的AI芯片",
+      "summary": "路透援引两名知情人士称，英伟达已告知中国客户暂停交付包括L20、RTX Pro 5000及6000D在内的四款产品，并取消原计划12月小规模交付RTX Pro 5500；暂停原因与期限尚不明确。公司未立即回应。",
+      "significance": "可能影响中国科技企业算力供应及相关上市公司预期；这是知情人士消息，不等于美国对这些产品发布了新禁令。",
       "source": "路透社",
-      "published_at": "2026-12-14 20:47（北京时间）",
-      "url": "https://www.reuters.com/markets/asia/chinese-sovereign-wealth-fund-cic-says-10-year-return-overseas-investment-2026-12-14/"
+      "published_at": "2026-12-15 13:09（北京时间）",
+      "url": "https://www.reuters.com/world/china/nvidia-halts-china-shipments-ai-chips-that-comply-with-us-export-rules-sources-2026-12-15/"
     },
     {
       "importance": "重要",
-      "category": "资金·信贷与外资观点",
-      "title": "11月新增信贷超预期，澳新银行称非银贷款增长可能与稳市有关",
-      "summary": "路透根据央行累计数据计算，11月新增人民币贷款2200亿元，高于调查预期1450亿元；贷款余额同比增速降至4.6%的历史低点。澳新银行策略师认为非银金融机构贷款增加可能与股市干预有关。",
-      "significance": "信贷数据反映资金需求与金融体系流动性；非银贷款用途是机构推测，不能视为国家队已买入的证据。",
-      "source": "路透社",
-      "published_at": "2026-12-14 18:34（北京时间）",
-      "url": "https://www.reuters.com/markets/asia/chinas-new-yuan-loans-rebound-more-than-expected-policy-support-2026-12-14/"
-    },
-    {
-      "importance": "重要",
-      "category": "其他市场要闻·上市公司",
-      "title": "紫光股份旗下新华三拟为英伟达产品赊购提供最高10亿美元担保",
-      "summary": "路透援引公司公告称，新华三拟为两家子公司采购英伟达产品提供最高10亿美元信用担保，计划期限为2027年4月至2029年5月，尚需股东批准；此前20亿美元额度仅覆盖一家子公司，两者不能直接比较。",
-      "significance": "关系上市公司科技供应链及信用风险敞口；公告未披露具体采购产品，也未说明是否受出口管制影响。",
-      "source": "路透社",
-      "published_at": "2026-12-14 18:18（北京时间）",
-      "url": "https://www.reuters.com/business/retail-consumer/chinas-h3c-plans-1-billion-nvidia-product-purchase-credit-guarantee-down-2-2026-12-14/"
+      "category": "外资·实际资金数据与汇率观点",
+      "title": "彭博：11月跨境美元收款创纪录，外资净买入境内股债回升",
+      "summary": "彭博援引外汇局数据称，11月跨境美元收款约4210亿美元，为2010年以来最高；跨境收支顺差近890亿美元。外汇局称境外投资者净买入境内债券和股票回升；BBVA策略师认为人民币回落可能吸引中期买盘。",
+      "significance": "数据为观察跨境资金和人民币提供线索；4210亿美元是收款总额，并非净流入，也不能全部归因于外资证券投资。汇率判断属于机构观点。",
+      "source": "彭博社（The Edge转载）",
+      "published_at": "2026-12-15 20:45（北京时间，彭博索引时间）",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-15/china-s-record-dollar-receipts-signal-source-of-yuan-support"
     }
   ]
 }
