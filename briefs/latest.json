@@ -1,26 +1,26 @@
 {
-  "date": "2026-12-16",
+  "date": "2026-12-17",
   "status": "news",
   "articles": [
     {
-      "importance": "重大",
-      "category": "其他市场要闻·科技供应链",
-      "title": "路透：英伟达据报暂停向中国交付多款符合美国出口规则的AI芯片",
-      "summary": "路透援引两名知情人士称，英伟达已告知中国客户暂停交付包括L20、RTX Pro 5000及6000D在内的四款产品，并取消原计划12月小规模交付RTX Pro 5500；暂停原因与期限尚不明确。公司未立即回应。",
-      "significance": "可能影响中国科技企业算力供应及相关上市公司预期；这是知情人士消息，不等于美国对这些产品发布了新禁令。",
-      "source": "路透社",
-      "published_at": "2026-12-15 13:09（北京时间）",
-      "url": "https://www.reuters.com/world/china/nvidia-halts-china-shipments-ai-chips-that-comply-with-us-export-rules-sources-2026-12-15/"
+      "importance": "重要",
+      "category": "其他市场要闻·国债与资金",
+      "title": "彭博：中国10年期国债收益率跌破1.5%，境外投资者连续增持",
+      "summary": "彭博报道，基准10年期国债收益率12月15日跌至1.49%，16日仍处低位；彭博称境外投资者持有中国国债截至11月连续第七个月增加。报道援引彭博行业研究观点称，经济疲弱和宽松预期支持债券需求。",
+      "significance": "国债价格与收益率反向变动，收益率低位反映债市定价与避险需求；降息是市场预期，外资连续增持不等于已披露当月买入规模。原文无法直接读取，概要依据可见转载。",
+      "source": "彭博社（The Edge等转载）",
+      "published_at": "2026-12-16 10:19（北京时间，12:45更新）",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-16/china-s-10-year-bond-yield-drops-below-1-5-on-pboc-easing-bets"
     },
     {
       "importance": "重要",
-      "category": "外资·实际资金数据与汇率观点",
-      "title": "彭博：11月跨境美元收款创纪录，外资净买入境内股债回升",
-      "summary": "彭博援引外汇局数据称，11月跨境美元收款约4210亿美元，为2010年以来最高；跨境收支顺差近890亿美元。外汇局称境外投资者净买入境内债券和股票回升；BBVA策略师认为人民币回落可能吸引中期买盘。",
-      "significance": "数据为观察跨境资金和人民币提供线索；4210亿美元是收款总额，并非净流入，也不能全部归因于外资证券投资。汇率判断属于机构观点。",
-      "source": "彭博社（The Edge转载）",
-      "published_at": "2026-12-15 20:45（北京时间，彭博索引时间）",
-      "url": "https://www.bloomberg.com/news/articles/2026-12-15/china-s-record-dollar-receipts-signal-source-of-yuan-support"
+      "category": "外资·观点与调查",
+      "title": "美银调查近11年来首次重列中国衰退风险，仅2%受访者列为首要风险",
+      "summary": "彭博报道，美银12月全球基金经理调查近11年来首次将中国经济衰退列为最大尾部风险选项，只有2%的受访者选择，六项中排名最后；较多受访者选择AI泡沫和大型云企业信用事件。",
+      "significance": "显示部分海外投资者关注中国经济下行对资产的潜在冲击；该调查反映风险认知，不是衰退预测，也不代表外资减持。原文仅能看到部分内容。",
+      "source": "彭博社（可见摘要及二次报道）",
+      "published_at": "2026-12-16 13:52（北京时间，报道索引时间）",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-16/-china-recession-risk-is-back-on-bofa-s-radar-after-over-decade"
     }
   ]
 }
