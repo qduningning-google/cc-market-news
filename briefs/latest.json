@@ -1,26 +1,26 @@
 {
-  "date": "2026-12-17",
+  "date": "2026-12-18",
   "status": "news",
   "articles": [
     {
-      "importance": "重要",
-      "category": "其他市场要闻·国债与资金",
-      "title": "彭博：中国10年期国债收益率跌破1.5%，境外投资者连续增持",
-      "summary": "彭博报道，基准10年期国债收益率12月15日跌至1.49%，16日仍处低位；彭博称境外投资者持有中国国债截至11月连续第七个月增加。报道援引彭博行业研究观点称，经济疲弱和宽松预期支持债券需求。",
-      "significance": "国债价格与收益率反向变动，收益率低位反映债市定价与避险需求；降息是市场预期，外资连续增持不等于已披露当月买入规模。原文无法直接读取，概要依据可见转载。",
-      "source": "彭博社（The Edge等转载）",
-      "published_at": "2026-12-16 10:19（北京时间，12:45更新）",
-      "url": "https://www.bloomberg.com/news/articles/2026-12-16/china-s-10-year-bond-yield-drops-below-1-5-on-pboc-easing-bets"
+      "importance": "重大",
+      "category": "其他市场要闻·汽车与贸易",
+      "title": "美国国会通过中国汽车限制法案，送交总统处理",
+      "summary": "路透称，美国众议院以405票对7票通过法案，参议院此前一致通过；法案拟禁止中国汽车在美国销售等至至少2042年，并于2032年前扩展至重型卡车和巴士。白宫未立即表示总统是否签署。彭博称，限制还涉及中国实体持股超过20%的企业；概要基于其可见内容。彭博原文：https://news.bgov.com/international-trade/senate-passes-chinese-car-ban-setting-up-final-house-vote-1",
+      "significance": "涉及比亚迪等中国车企的美国市场准入和海外业务预期；法案已通过国会，但总统是否签署及最终生效仍待确认。",
+      "source": "路透社、彭博社（彭博可见摘要）",
+      "published_at": "路透 2026-12-18 00:39；彭博 00:53（北京时间）",
+      "url": "https://www.reuters.com/world/us-house-votes-overwhelmingly-approve-chinese-car-ban-2026-12-17/"
     },
     {
       "importance": "重要",
-      "category": "外资·观点与调查",
-      "title": "美银调查近11年来首次重列中国衰退风险，仅2%受访者列为首要风险",
-      "summary": "彭博报道，美银12月全球基金经理调查近11年来首次将中国经济衰退列为最大尾部风险选项，只有2%的受访者选择，六项中排名最后；较多受访者选择AI泡沫和大型云企业信用事件。",
-      "significance": "显示部分海外投资者关注中国经济下行对资产的潜在冲击；该调查反映风险认知，不是衰退预测，也不代表外资减持。原文仅能看到部分内容。",
-      "source": "彭博社（可见摘要及二次报道）",
-      "published_at": "2026-12-16 13:52（北京时间，报道索引时间）",
-      "url": "https://www.bloomberg.com/news/articles/2026-12-16/-china-recession-risk-is-back-on-bofa-s-radar-after-over-decade"
+      "category": "监管·人民币与跨境融资",
+      "title": "路透：监管部门据报考虑以窗口指导便利外资行跨境人民币放贷",
+      "summary": "路透援引两名知情人士称，金融监管部门曾向部分外资银行表示，可通过窗口指导逐案放松跨境人民币贷款发放限制，监管部门未就此回应。路透援引官方数据称，今年熊猫债发行超3000亿元，上年为1830亿元。",
+      "significance": "跨境融资及人民币债券供给的变化可能影响境外投资者参与和资金成本；逐案窗口指导属于知情人士消息，不应视作已普遍实施的新规。",
+      "source": "路透社",
+      "published_at": "2026-12-18 07:05（北京时间）",
+      "url": "https://www.reuters.com/business/finance/behind-chinas-renewed-push-turn-geopolitical-turmoil-into-yuan-gains-2026-12-17/"
     }
   ]
 }
