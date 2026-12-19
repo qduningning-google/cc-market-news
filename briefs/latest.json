@@ -1,26 +1,26 @@
 {
-  "date": "2026-12-18",
+  "date": "2026-12-19",
   "status": "news",
   "articles": [
     {
       "importance": "重大",
-      "category": "其他市场要闻·汽车与贸易",
-      "title": "美国国会通过中国汽车限制法案，送交总统处理",
-      "summary": "路透称，美国众议院以405票对7票通过法案，参议院此前一致通过；法案拟禁止中国汽车在美国销售等至至少2042年，并于2032年前扩展至重型卡车和巴士。白宫未立即表示总统是否签署。彭博称，限制还涉及中国实体持股超过20%的企业；概要基于其可见内容。彭博原文：https://news.bgov.com/international-trade/senate-passes-chinese-car-ban-setting-up-final-house-vote-1",
-      "significance": "涉及比亚迪等中国车企的美国市场准入和海外业务预期；法案已通过国会，但总统是否签署及最终生效仍待确认。",
-      "source": "路透社、彭博社（彭博可见摘要）",
-      "published_at": "路透 2026-12-18 00:39；彭博 00:53（北京时间）",
-      "url": "https://www.reuters.com/world/us-house-votes-overwhelmingly-approve-chinese-car-ban-2026-12-17/"
+      "category": "监管·国家队资金",
+      "title": "中信证券估计国家队转向更频繁的小额买入，增配小盘股",
+      "summary": "彭博援引中信证券分析称，近几周国家队稳市买入转向金额更小、频率更高，并增加小市值股票配置。彭博原文无法完整读取，概要仅据可见摘要。",
+      "significance": "若估计准确，稳市资金的节奏和覆盖范围有所变化；这是券商对市场交易的推断，并非汇金公告或已核实的具体账户交易。",
+      "source": "彭博社（原文可见摘要）",
+      "published_at": "2026-12-18 12:23（北京时间，报道索引时间）",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-18/china-national-team-changes-stock-buying-strategy-citic-says"
     },
     {
       "importance": "重要",
-      "category": "监管·人民币与跨境融资",
-      "title": "路透：监管部门据报考虑以窗口指导便利外资行跨境人民币放贷",
-      "summary": "路透援引两名知情人士称，金融监管部门曾向部分外资银行表示，可通过窗口指导逐案放松跨境人民币贷款发放限制，监管部门未就此回应。路透援引官方数据称，今年熊猫债发行超3000亿元，上年为1830亿元。",
-      "significance": "跨境融资及人民币债券供给的变化可能影响境外投资者参与和资金成本；逐案窗口指导属于知情人士消息，不应视作已普遍实施的新规。",
+      "category": "外资·观点与实际配置",
+      "title": "路透：外资机构下调中国评级，基金配置数据出现分歧",
+      "summary": "路透称，法国兴业银行和瑞士宝盛将中国股票评级由超配降至中性；摩根士丹利对中国股市维持中性，并将互联网板块降至低配。EPFR称亚洲除日本基金近月降低中国配置；Copley则称超过半数新兴市场基金超配中国股票。",
+      "significance": "反映海外机构对盈利及科技供应链风险的审慎态度。两家数据机构对新兴市场基金配置的表述有差异，原文未解释统计口径，不能将其视为一致资金流向；评级变化不等于实际交易。",
       "source": "路透社",
-      "published_at": "2026-12-18 07:05（北京时间）",
-      "url": "https://www.reuters.com/business/finance/behind-chinas-renewed-push-turn-geopolitical-turmoil-into-yuan-gains-2026-12-17/"
+      "published_at": "2026-12-18 16:35（北京时间）",
+      "url": "https://www.reuters.com/business/finance/china-stocks-lose-their-lustre-ai-euphoria-gives-way-hard-reality-2026-12-18/"
     }
   ]
 }
