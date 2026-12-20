@@ -1,26 +1,5 @@
 {
-  "date": "2026-12-19",
-  "status": "news",
-  "articles": [
-    {
-      "importance": "重大",
-      "category": "监管·国家队资金",
-      "title": "中信证券估计国家队转向更频繁的小额买入，增配小盘股",
-      "summary": "彭博援引中信证券分析称，近几周国家队稳市买入转向金额更小、频率更高，并增加小市值股票配置。彭博原文无法完整读取，概要仅据可见摘要。",
-      "significance": "若估计准确，稳市资金的节奏和覆盖范围有所变化；这是券商对市场交易的推断，并非汇金公告或已核实的具体账户交易。",
-      "source": "彭博社（原文可见摘要）",
-      "published_at": "2026-12-18 12:23（北京时间，报道索引时间）",
-      "url": "https://www.bloomberg.com/news/articles/2026-12-18/china-national-team-changes-stock-buying-strategy-citic-says"
-    },
-    {
-      "importance": "重要",
-      "category": "外资·观点与实际配置",
-      "title": "路透：外资机构下调中国评级，基金配置数据出现分歧",
-      "summary": "路透称，法国兴业银行将中国股票评级下调至中性，瑞士宝盛从超配降至中性；摩根士丹利对中国股市维持中性，并将互联网板块降至低配。EPFR称亚洲除日本基金近月降低中国配置；Copley则称超过半数新兴市场基金超配中国股票。",
-      "significance": "反映海外机构对盈利及科技供应链风险的审慎态度。两家数据机构对新兴市场基金配置的表述有差异，原文未解释统计口径，不能将其视为一致资金流向；评级变化不等于实际交易。",
-      "source": "路透社",
-      "published_at": "2026-12-18 16:35（北京时间）",
-      "url": "https://www.reuters.com/business/finance/china-stocks-lose-their-lustre-ai-euphoria-gives-way-hard-reality-2026-12-18/"
-    }
-  ]
+  "date": "2026-12-20",
+  "status": "no_news",
+  "articles": []
 }
