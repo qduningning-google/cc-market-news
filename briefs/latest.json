@@ -1,5 +1,26 @@
 {
-  "date": "2026-12-20",
-  "status": "no_news",
-  "articles": []
+  "date": "2026-12-21",
+  "status": "news",
+  "articles": [
+    {
+      "importance": "重要",
+      "category": "其他市场要闻·港股IPO",
+      "title": "香港IPO募资放缓，逾600家公司排队申请上市",
+      "summary": "彭博统计显示，香港今年IPO募资528亿美元；本季度截至报道时仅逾30亿美元，上季度为224亿美元。逾600家公司申请待处理，今年十大IPO中9只交易价格低于发行价。",
+      "significance": "显示港股新股融资及上市后表现转弱；交易人士认为估值、投资者选择和审批节奏影响发行，申请数量不等于最终上市数量。概要依据Mint转载。",
+      "source": "彭博社（Mint转载）",
+      "published_at": "2026-12-20 09:00（北京时间，彭博索引时间）",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-20/hong-kong-s-ipo-boom-loses-steam-with-600-deals-in-waiting"
+    },
+    {
+      "importance": "重要",
+      "category": "外资·机构观点",
+      "title": "华尔街三家机构仍预期中国股市2027年上涨，但下调目标基准",
+      "summary": "彭博称，摩根大通、高盛和摩根士丹利2026年看涨预测落空；截至12月18日，MSCI中国指数年内跌23%、沪深300跌14%。三家机构的2027年末目标相对当时水平分别隐含MSCI中国上涨18%至32%、沪深300上涨13%至20%。",
+      "significance": "显示外资机构仍看好反弹，但预期依赖估值、政策及盈利改善；目标价是预测，不代表实际增持或保证收益。概要依据彭博转载。",
+      "source": "彭博社（Moneycontrol转载）",
+      "published_at": "2026-12-20 08:00（北京时间，彭博索引时间）",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-20/wall-street-s-china-stock-bets-go-awry-after-20-market-rout"
+    }
+  ]
 }
