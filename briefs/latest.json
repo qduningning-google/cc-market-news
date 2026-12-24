@@ -1,26 +1,36 @@
 {
-  "date": "2026-12-23",
+  "date": "2026-12-24",
   "status": "news",
   "articles": [
     {
-      "importance": "重要",
-      "category": "国家队·资金动向",
-      "title": "国家队常用的两只成长型 ETF 规模创纪录",
-      "summary": "彭博报道，易方达创业板 ETF 规模达到1507亿元，易方达科创50 ETF 达到1041亿元，近两个月在所跟踪指数下跌的同时规模扩大。两只基金是国家队常用工具；规模增长本身不能确认买方身份或国家队买入金额。概要依据彭博由 The Edge 转载的可见内容。",
-      "significance": "反映成长及科技板块 ETF 获得较多资金支持，是观察稳市资金覆盖范围的重要线索；不能据此断定上涨趋势或后续买入力度。",
-      "source": "彭博社（The Edge 转载）",
-      "published_at": "2026-12-22 15:23（北京时间，转载发布时间）",
-      "url": "https://www.bloomberg.com/news/articles/2026-12-22/china-etfs-reach-record-sizes-as-national-team-ramps-up-support"
+      "importance": "重大",
+      "category": "其他市场要闻·贸易与风险",
+      "title": "美方称中美贸易协议延长六个月至2027年7月10日",
+      "summary": "美国财政部长贝森特与贸易代表格里尔发表联合声明称，中美同意将釜山贸易协议延长六个月至2027年7月10日。路透称，该协议旨在缓解2025年关税升级期间采取的限制。",
+      "significance": "协议延期降低近期贸易安排到期的不确定性，关系中国出口企业及市场风险偏好；美方表态不代表芯片出口争议已经解决。",
+      "source": "路透社",
+      "published_at": "2026-12-24 05:18（北京时间）",
+      "url": "https://www.reuters.com/world/china/us-china-agree-6-month-extension-busan-trade-pact-2026-12-23/"
     },
     {
       "importance": "重要",
-      "category": "监管·人工智能",
-      "title": "证监会官员提出加强资本市场人工智能风险防范",
-      "summary": "路透援引《中国证券报》报道，证监会科技监管部门副司长刘铁斌提出加强 AI 风险防范、保障人工问责和否决权，并打击利用 AI 非法荐股及传播虚假信息；他还建议核心业务部署或升级 AI 智能体前进行安全评估。",
-      "significance": "有关表态涉及券商和其他市场机构的 AI 应用及投资者保护；目前属于官员公开表态，不应视为已出台的新规。",
+      "category": "外资·机构观点",
+      "title": "调查显示受访者对中国长期投资重要性的看法升温",
+      "summary": "路透援引 Teneo 调查称，59%受访者预计中国十年后将是极重要的投资市场，高于上年的41%。调查包括超过400位上市公司首席执行官和340位机构投资者，涉及企业与投资组合总价值约42万亿美元。",
+      "significance": "显示受访群体对中国长期投资地位的看法改善；样本同时包括企业负责人和投资者，调查观点不等于外资实际增持或资金流入。",
       "source": "路透社",
-      "published_at": "2026-12-22 11:48（北京时间）",
-      "url": "https://www.reuters.com/legal/government/chinas-securities-regulator-vows-step-up-efforts-against-ai-risks-state-media-2026-12-22/"
+      "published_at": "2026-12-23 14:02（北京时间）",
+      "url": "https://www.reuters.com/legal/transactional/global-investors-grow-more-bullish-china-fret-tech-disruptions-teneo-survey-2026-12-23/"
+    },
+    {
+      "importance": "重要",
+      "category": "其他市场要闻·稀土与半导体",
+      "title": "知情人士称中国考虑扩大稀土出口限制",
+      "summary": "两名知情人士向路透表示，中国正考虑针对美国芯片立法扩大稀土出口限制，包括可能全面禁止出口；一人称还在考虑将管制扩展至含中国稀土的外国制造芯片设备。路透无法确认是否已决定实施或针对哪些市场。",
+      "significance": "若相关措施最终出台，可能影响稀土、半导体供应链及相关上市公司；报道是知情人士消息，并非已公布或实施的政策。",
+      "source": "路透社",
+      "published_at": "2026-12-23 16:40（北京时间）",
+      "url": "https://www.reuters.com/world/china/china-weighs-broader-rare-earth-export-curbs-showdown-over-us-chip-bill-sources-2026-12-23/"
     }
   ]
 }
