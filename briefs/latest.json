@@ -1,36 +1,26 @@
 {
-  "date": "2026-12-24",
+  "date": "2026-12-26",
   "status": "news",
   "articles": [
     {
-      "importance": "重大",
-      "category": "其他市场要闻·贸易与风险",
-      "title": "美方称中美贸易协议延长六个月至2027年7月10日",
-      "summary": "美国财政部长贝森特与贸易代表格里尔发表联合声明称，中美同意将釜山贸易协议延长六个月至2027年7月10日。路透称，该协议旨在缓解2025年关税升级期间采取的限制。",
-      "significance": "协议延期降低近期贸易安排到期的不确定性，关系中国出口企业及市场风险偏好；美方表态不代表芯片出口争议已经解决。",
-      "source": "路透社",
-      "published_at": "2026-12-24 05:18（北京时间）",
-      "url": "https://www.reuters.com/world/china/us-china-agree-6-month-extension-busan-trade-pact-2026-12-23/"
+      "importance": "重要",
+      "category": "监管·债券与流动性",
+      "title": "央行强调关注债市非理性交易，维持金融市场稳定",
+      "summary": "路透报道，央行货币政策委员会12月19日会议提出监测评估债券市场运行，密切关注主要投资者非理性交易，并保持流动性充裕。彭博补充称，10年期国债收益率上周首次跌破1.5%；彭博原文：https://www.bloomberg.com/news/articles/2026-12-25/china-s-central-bank-flags-bond-market-risks-after-yields-slide",
+      "significance": "公开表态显示监管关注债券交易及市场稳定；并未宣布新的交易限制。彭博内容依据 Yahoo Finance 转载。",
+      "source": "路透社；彭博社（Yahoo Finance转载）",
+      "published_at": "2026-12-25 19:06（北京时间，路透与彭博报道时间）",
+      "url": "https://www.reuters.com/world/chinas-central-bank-vows-maintain-financial-market-stability-2026-12-25/"
     },
     {
       "importance": "重要",
-      "category": "外资·机构观点",
-      "title": "调查显示受访者对中国长期投资重要性的看法升温",
-      "summary": "路透援引 Teneo 调查称，59%受访者预计中国十年后将是极重要的投资市场，高于上年的41%。调查包括超过400位上市公司首席执行官和340位机构投资者，涉及企业与投资组合总价值约42万亿美元。",
-      "significance": "显示受访群体对中国长期投资地位的看法改善；样本同时包括企业负责人和投资者，调查观点不等于外资实际增持或资金流入。",
+      "category": "政策·财政",
+      "title": "财政部计划2027年加大财政支出力度",
+      "summary": "路透援引财政工作会议声明称，财政部计划2027年增加支出，加强促消费与民间投资的财政举措，适度安排地方新增债务额度，并增加对地方转移支付。",
+      "significance": "财政政策方向涉及地方债供给、企业盈利与消费预期；报道未披露具体新增支出金额或债务额度，相关安排仍待后续明确。",
       "source": "路透社",
-      "published_at": "2026-12-23 14:02（北京时间）",
-      "url": "https://www.reuters.com/legal/transactional/global-investors-grow-more-bullish-china-fret-tech-disruptions-teneo-survey-2026-12-23/"
-    },
-    {
-      "importance": "重要",
-      "category": "其他市场要闻·稀土与半导体",
-      "title": "知情人士称中国考虑扩大稀土出口限制",
-      "summary": "两名知情人士向路透表示，中国正考虑针对美国芯片立法扩大稀土出口限制，包括可能全面禁止出口；一人称还在考虑将管制扩展至含中国稀土的外国制造芯片设备。路透无法确认是否已决定实施或针对哪些市场。",
-      "significance": "若相关措施最终出台，可能影响稀土、半导体供应链及相关上市公司；报道是知情人士消息，并非已公布或实施的政策。",
-      "source": "路透社",
-      "published_at": "2026-12-23 16:40（北京时间）",
-      "url": "https://www.reuters.com/world/china/china-weighs-broader-rare-earth-export-curbs-showdown-over-us-chip-bill-sources-2026-12-23/"
+      "published_at": "2026-12-25 12:32（北京时间）",
+      "url": "https://www.reuters.com/markets/asia/china-plans-boost-spending-next-year-prop-up-economy-2026-12-25/"
     }
   ]
 }
