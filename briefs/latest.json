@@ -1,5 +1,16 @@
 {
-  "date": "2026-12-27",
-  "status": "no_news",
-  "articles": []
+  "date": "2026-12-28",
+  "status": "news",
+  "articles": [
+    {
+      "importance": "重要",
+      "category": "监管与国家队·稳市机制",
+      "title": "中证协研究建议平准基金与央行工具协同稳市",
+      "summary": "彭博援引《证券时报》称，证券业研究建议国家队平准基金与央行流动性工具加强协同，应对异常市场波动。据每经援引中证协内部刊物研究，建议设置预期管理、平准基金入市、央行工具支持三层响应；研究估计截至2025年底国家队持有ETF约1.53万亿元。",
+      "significance": "研究为观察稳市资金的触发条件和流动性保障提供线索；属于研究建议，并非已出台规则。持仓为历史估计，不代表近期新增买入。彭博全文不可读取，概要基于可见内容及研究转述。",
+      "source": "彭博社（可见摘要；每经援引中证协研究补充）",
+      "published_at": "2026-12-27 12:15（北京时间，彭博索引时间）",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-27/china-s-stock-market-group-calls-for-coordinated-support-report"
+    }
+  ]
 }
