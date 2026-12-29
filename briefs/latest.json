@@ -1,16 +1,26 @@
 {
-  "date": "2026-12-28",
+  "date": "2026-12-29",
   "status": "news",
   "articles": [
     {
       "importance": "重要",
-      "category": "监管与国家队·稳市机制",
-      "title": "中证协研究建议平准基金与央行工具协同稳市",
-      "summary": "彭博援引《证券时报》称，证券业研究建议国家队平准基金与央行流动性工具加强协同，应对异常市场波动。据每经援引中证协内部刊物研究，建议设置预期管理、平准基金入市、央行工具支持三层响应；研究估计截至2025年底国家队持有ETF约1.53万亿元。",
-      "significance": "研究为观察稳市资金的触发条件和流动性保障提供线索；属于研究建议，并非已出台规则。持仓为历史估计，不代表近期新增买入。彭博全文不可读取，概要基于可见内容及研究转述。",
-      "source": "彭博社（可见摘要；每经援引中证协研究补充）",
-      "published_at": "2026-12-27 12:15（北京时间，彭博索引时间）",
-      "url": "https://www.bloomberg.com/news/articles/2026-12-27/china-s-stock-market-group-calls-for-coordinated-support-report"
+      "category": "其他市场要闻·上市公司与半导体",
+      "title": "美国拟将长鑫存储移出国防部中国军事企业清单",
+      "summary": "路透援引美国国防部《联邦公报》通知称，美国正将长鑫存储移出中国军事企业清单。国防部保留日后依据补充理由重新列入的权利。路透称，长鑫存储7月在上海上市募资约86亿美元。",
+      "significance": "涉及科创板大型存储芯片企业的海外政策风险；移出特定国防部清单不代表其他出口管制或限制自动解除。",
+      "source": "路透社",
+      "published_at": "2026-12-28 23:24（北京时间）",
+      "url": "https://www.reuters.com/technology/us-removes-cxmt-pentagons-list-chinese-military-companies-notice-shows-2026-12-28/"
+    },
+    {
+      "importance": "重要",
+      "category": "其他市场要闻·银行与支付",
+      "title": "知情人士称三家国有大行拟提高网络安全预算",
+      "summary": "路透援引知情人士称，工行、农行和建行计划2027年将网络安全支出提高约10%至15%，三家银行未立即回应。路透另援引财新报道，逾50家支付机构关联的结算账户遭AI工具辅助入侵，一位消息人士予以确认。",
+      "significance": "涉及上市大行的运营安全及支付行业风险；预算增幅为知情人士所述计划，尚非银行正式公告。",
+      "source": "路透社（入侵事件援引财新及消息人士）",
+      "published_at": "2026-12-28 16:50（北京时间）",
+      "url": "https://www.reuters.com/world/chinese-banks-raise-cybersecurity-spending-2027-ai-hacking-fears-mount-sources-2026-12-28/"
     }
   ]
 }
