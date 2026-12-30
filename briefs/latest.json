@@ -1,26 +1,26 @@
 {
-  "date": "2026-12-29",
+  "date": "2026-12-30",
   "status": "news",
   "articles": [
     {
       "importance": "重要",
-      "category": "其他市场要闻·上市公司与半导体",
-      "title": "美国拟将长鑫存储移出国防部中国军事企业清单",
-      "summary": "路透援引美国国防部《联邦公报》通知称，美国正将长鑫存储移出中国军事企业清单。国防部保留日后依据补充理由重新列入的权利。路透称，长鑫存储7月在上海上市募资约86亿美元。",
-      "significance": "涉及科创板大型存储芯片企业的海外政策风险；移出特定国防部清单不代表其他出口管制或限制自动解除。",
-      "source": "路透社",
-      "published_at": "2026-12-28 23:24（北京时间）",
-      "url": "https://www.reuters.com/technology/us-removes-cxmt-pentagons-list-chinese-military-companies-notice-shows-2026-12-28/"
+      "category": "其他市场要闻·地产债务",
+      "title": "万科考虑整体处理约130亿元境内债券",
+      "summary": "彭博援引万科公告称，公司正考虑重组约130亿元境内债务，涉及13只债务工具；此前两只已展期人民币债的三年延期方案遭债权人否决。公司称，如推进重组将召开债券持有人会议，具体条款尚未披露。",
+      "significance": "从逐笔协商转向研究整体方案，反映房企融资和信用风险仍需关注；重组尚处考虑阶段，不代表方案已获通过。概要依据 The Edge 的彭博转载。",
+      "source": "彭博社（The Edge转载）",
+      "published_at": "2026-12-29 10:09（北京时间，转载发布时间）",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-29/vanke-mulls-plan-to-restructure-1-9-billion-of-onshore-bonds"
     },
     {
       "importance": "重要",
-      "category": "其他市场要闻·银行与支付",
-      "title": "知情人士称三家国有大行拟提高网络安全预算",
-      "summary": "路透援引知情人士称，工行、农行和建行计划2027年将网络安全支出提高约10%至15%，三家银行未立即回应。路透另援引财新报道，逾50家支付机构关联的结算账户遭AI工具辅助入侵，一位消息人士予以确认。",
-      "significance": "涉及上市大行的运营安全及支付行业风险；预算增幅为知情人士所述计划，尚非银行正式公告。",
-      "source": "路透社（入侵事件援引财新及消息人士）",
-      "published_at": "2026-12-28 16:50（北京时间）",
-      "url": "https://www.reuters.com/world/chinese-banks-raise-cybersecurity-spending-2027-ai-hacking-fears-mount-sources-2026-12-28/"
+      "category": "其他市场要闻·债券融资",
+      "title": "知情人士称港铁考虑首发约150亿元熊猫债",
+      "summary": "彭博援引知情人士称，港铁考虑首次在内地发行约150亿元人民币熊猫债，拟分5年、7年和10年三档绿色债券，最快可能于下月推介；细节尚未确定，港铁未立即回应。彭博数据称境外发行人今年已在境内募资3160亿元，平均利率1.875%。",
+      "significance": "拟议融资显示境外机构对人民币债券市场及较低融资成本的关注；这是知情人士消息，发行尚未确定。概要依据 The Edge 的彭博转载。",
+      "source": "彭博社（The Edge转载）",
+      "published_at": "2026-12-29 11:02（北京时间，转载发布时间）",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-29/hong-kong-s-mtr-seeks-2-2-billion-in-debut-panda-bond-offering"
     }
   ]
 }
