@@ -1,26 +1,16 @@
 {
-  "date": "2026-12-30",
+  "date": "2026-12-31",
   "status": "news",
   "articles": [
     {
       "importance": "重要",
-      "category": "其他市场要闻·地产债务",
-      "title": "万科考虑整体处理约130亿元境内债券",
-      "summary": "彭博援引万科公告称，公司正考虑重组约130亿元境内债务，涉及13只债务工具；此前两只已展期人民币债的三年延期方案遭债权人否决。公司称，如推进重组将召开债券持有人会议，具体条款尚未披露。",
-      "significance": "从逐笔协商转向研究整体方案，反映房企融资和信用风险仍需关注；重组尚处考虑阶段，不代表方案已获通过。概要依据 The Edge 的彭博转载。",
-      "source": "彭博社（The Edge转载）",
-      "published_at": "2026-12-29 10:09（北京时间，转载发布时间）",
-      "url": "https://www.bloomberg.com/news/articles/2026-12-29/vanke-mulls-plan-to-restructure-1-9-billion-of-onshore-bonds"
-    },
-    {
-      "importance": "重要",
-      "category": "其他市场要闻·债券融资",
-      "title": "知情人士称港铁考虑首发约150亿元熊猫债",
-      "summary": "彭博援引知情人士称，港铁考虑首次在内地发行约150亿元人民币熊猫债，拟分5年、7年和10年三档绿色债券，最快可能于下月推介；细节尚未确定，港铁未立即回应。彭博数据称境外发行人今年已在境内募资3160亿元，平均利率1.875%。",
-      "significance": "拟议融资显示境外机构对人民币债券市场及较低融资成本的关注；这是知情人士消息，发行尚未确定。概要依据 The Edge 的彭博转载。",
-      "source": "彭博社（The Edge转载）",
-      "published_at": "2026-12-29 11:02（北京时间，转载发布时间）",
-      "url": "https://www.bloomberg.com/news/articles/2026-12-29/hong-kong-s-mtr-seeks-2-2-billion-in-debut-panda-bond-offering"
+      "category": "其他市场要闻",
+      "title": "路透年度市场回顾：沪深300年内下跌约17%，人民币升值近5%",
+      "summary": "路透12月30日的全球市场回顾称，沪深300指数年内下跌约17%，人民币年内升值近5%，接近五年高位；数据为报道时点的年内表现。",
+      "significance": "股汇表现分化为评估中国资产的年度回报与汇率影响提供背景，不代表外资已增持或减持。",
+      "source": "路透社",
+      "published_at": "2026-12-30 20:37（北京时间）",
+      "url": "https://www.reuters.com/world/china/global-markets-2026-pix-2026-12-30/"
     }
   ]
 }
