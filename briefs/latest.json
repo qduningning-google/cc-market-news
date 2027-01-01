@@ -1,16 +1,36 @@
 {
-  "date": "2026-12-31",
+  "date": "2027-01-01",
   "status": "news",
   "articles": [
     {
-      "importance": "重要",
-      "category": "其他市场要闻",
-      "title": "路透年度市场回顾：沪深300年内下跌约17%，人民币升值近5%",
-      "summary": "路透12月30日的全球市场回顾称，沪深300指数年内下跌约17%，人民币年内升值近5%，接近五年高位；数据为报道时点的年内表现。",
-      "significance": "股汇表现分化为评估中国资产的年度回报与汇率影响提供背景，不代表外资已增持或减持。",
+      "importance": "重大",
+      "category": "监管政策",
+      "title": "金融法获通过，将于2027年4月1日施行",
+      "summary": "路透称，全国人大常委会三审通过金融法，为金融机构、产品与服务及金融风险处置设立总体框架；同时通过银行业监督管理法修订及修改中国人民银行法的决定。",
+      "significance": "金融业基础立法和监管协调可能影响金融机构及投资者；路透对跨境业务限制的描述依据三审草案，正式条文细节须核对。",
       "source": "路透社",
-      "published_at": "2026-12-30 20:37（北京时间）",
-      "url": "https://www.reuters.com/world/china/global-markets-2026-pix-2026-12-30/"
+      "published_at": "2026-12-31 16:38（北京时间）",
+      "url": "https://www.reuters.com/world/china-passes-financial-sector-law-tighten-oversight-protect-investors-2026-12-31/"
+    },
+    {
+      "importance": "重大",
+      "category": "国家队资金",
+      "title": "中国国新、中国诚通表示将加大股票增持",
+      "summary": "中国国新称其子公司自2025年4月以来累计增持700亿元，并将继续增持；中国诚通称已运用逾600亿元央行再贷款增持，计划进一步提高权益配置。两组金额的统计期间和资金口径不同。",
+      "significance": "两家央企公布历史投入并表达后续增持意向，为国家队稳市提供具体资金线索；未来增持规模尚未披露。",
+      "source": "路透社",
+      "published_at": "2026-12-31 10:11（北京时间）",
+      "url": "https://www.reuters.com/markets/europe/china-state-investment-firms-pledge-help-stabilise-stock-market-2026-12-31/"
+    },
+    {
+      "importance": "重要",
+      "category": "人民币与外资观点",
+      "title": "人民币一篮子指数升至近五年高位，中美利差扩大",
+      "summary": "路透称，12月31日人民币一篮子指数为106.76，年内升约9%；当日10:53在岸人民币报6.6646元/美元，中美10年期国债收益率差达353个基点。巴克莱认为贸易顺差支持外汇流入，但也增加贸易摩擦风险。",
+      "significance": "汇率和利差影响中国资产的外币回报及跨境配置；巴克莱判断属于机构观点，不代表已发生的证券资金流向。",
+      "source": "路透社",
+      "published_at": "2026-12-31 12:12（北京时间）",
+      "url": "https://www.reuters.com/markets/asia/chinas-yuan-poised-best-year-since-2020-exports-fx-inflows-fuel-gains-2026-12-31/"
     }
   ]
 }
