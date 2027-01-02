@@ -1,36 +1,26 @@
 {
-  "date": "2027-01-01",
+  "date": "2027-01-02",
   "status": "news",
   "articles": [
     {
       "importance": "重大",
-      "category": "监管政策",
-      "title": "金融法获通过，将于2027年4月1日施行",
-      "summary": "路透称，全国人大常委会三审通过金融法，为金融机构、产品与服务及金融风险处置设立总体框架；同时通过银行业监督管理法修订及修改中国人民银行法的决定。",
-      "significance": "金融业基础立法和监管协调可能影响金融机构及投资者；路透对跨境业务限制的描述依据三审草案，正式条文细节须核对。",
-      "source": "路透社",
-      "published_at": "2026-12-31 16:38（北京时间）",
-      "url": "https://www.reuters.com/world/china-passes-financial-sector-law-tighten-oversight-protect-investors-2026-12-31/"
-    },
-    {
-      "importance": "重大",
-      "category": "国家队资金",
-      "title": "中国国新、中国诚通表示将加大股票增持",
-      "summary": "中国国新称其子公司自2025年4月以来累计增持700亿元，并将继续增持；中国诚通称已运用逾600亿元央行再贷款增持，计划进一步提高权益配置。两组金额的统计期间和资金口径不同。",
-      "significance": "两家央企公布历史投入并表达后续增持意向，为国家队稳市提供具体资金线索；未来增持规模尚未披露。",
-      "source": "路透社",
-      "published_at": "2026-12-31 10:11（北京时间）",
-      "url": "https://www.reuters.com/markets/europe/china-state-investment-firms-pledge-help-stabilise-stock-market-2026-12-31/"
+      "category": "债券与信用风险",
+      "title": "恒大地产被法院宣告破产，境内清算与境外母公司清盘分别进行",
+      "summary": "路透称，广州中院于2026年12月31日宣告恒大地产集团破产；债权人已申报约1.2万亿元债权，公司现金为3.8亿元。彭博报道其境外清盘人截至9月底追回约4.33亿美元，债权申索约460亿美元；两组金额涉及不同主体和程序。彭博信息据The Edge转载，原文：https://www.bloomberg.com/news/articles/2027-01-01/chinese-court-declares-evergrande-s-main-onshore-unit-bankrupt",
+      "significance": "司法裁定推进境内债务处置，也突显债权回收的不确定性；境外清盘与境内破产不能混同。",
+      "source": "路透社原文；彭博社（The Edge转载）",
+      "published_at": "路透：2027-01-01 10:16；彭博转载：2027-01-01 18:19（北京时间）",
+      "url": "https://www.reuters.com/legal/litigation/china-court-declares-evergrandes-main-property-unit-bankrupt-2027-01-01/"
     },
     {
       "importance": "重要",
-      "category": "人民币与外资观点",
-      "title": "人民币一篮子指数升至近五年高位，中美利差扩大",
-      "summary": "路透称，12月31日人民币一篮子指数为106.76，年内升约9%；当日10:53在岸人民币报6.6646元/美元，中美10年期国债收益率差达353个基点。巴克莱认为贸易顺差支持外汇流入，但也增加贸易摩擦风险。",
-      "significance": "汇率和利差影响中国资产的外币回报及跨境配置；巴克莱判断属于机构观点，不代表已发生的证券资金流向。",
+      "category": "其他市场要闻",
+      "title": "美国对华先进芯片限制法案预计生效，半导体产业链面临风险",
+      "summary": "路透报道，美国总统称不会否决强化先进芯片和制造设备对华出口管制的法案；若不否决，法案将在当地周五未经签署成为法律。路透此前报道中国正考虑采取包括可能全面禁止稀土出口在内的反制措施。",
+      "significance": "拟议限制和潜在反制可能影响中国芯片企业设备维护、扩产与产业链估值；报道时点法案仍属预计生效，反制仍属考虑。",
       "source": "路透社",
-      "published_at": "2026-12-31 12:12（北京时间）",
-      "url": "https://www.reuters.com/markets/asia/chinas-yuan-poised-best-year-since-2020-exports-fx-inflows-fuel-gains-2026-12-31/"
+      "published_at": "2027-01-01 22:31（北京时间）",
+      "url": "https://www.reuters.com/legal/government/us-chip-curbs-china-set-become-law-risking-renewed-trade-tensions-2027-01-01/"
     }
   ]
 }
